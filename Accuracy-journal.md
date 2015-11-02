@@ -5,3 +5,4 @@ Small dataset:
 Submission server:
 * 100 random features -> [failed](http://project.las.ethz.ch/submissionresult?id=2039) (batch size 500)
 * 20 random features -> [failed](http://project.las.ethz.ch/submissionresult?id=2040) (batch size 100)
+* 10 random features -> [...](http://project.las.ethz.ch/submissionresult?id=2041) (batch size 1000)
