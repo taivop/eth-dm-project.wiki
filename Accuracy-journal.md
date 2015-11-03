@@ -4,4 +4,8 @@ Small dataset:
 
 Submission server (Infinite batch size):
 * 10 random features: [0.63968](http://project.las.ethz.ch/submissionresult?id=2063)
-* 100 random features: [...](http://project.las.ethz.ch/submissionresult?id=2065)
+* 100 random features: [0.77096](http://project.las.ethz.ch/submissionresult?id=2065)
+* 120 random features: [...](http://project.las.ethz.ch/submissionresult?id=2066)
+
+Easy baseline: 0.77576
+Hard baseline: 0.83011
