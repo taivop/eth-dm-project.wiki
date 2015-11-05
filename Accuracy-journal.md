@@ -12,7 +12,7 @@ Submission server (new)
 * 800 random features: [0.7601](http://project.las.ethz.ch/svmsubmit)
 * 400 random features, sklearn training algorithm: [0.78507](http://project.las.ethz.ch/submissionresult?id=2260)
 * 400 random features, everything from Taivo: [0.78601](http://project.las.ethz.ch/submissionresult?id=2267)
-* 400 random features, L2 and intercept: [...](http://project.las.ethz.ch/submissionresult?id=2270)
+* 400 random features, L2 and intercept: [0.79779](http://project.las.ethz.ch/submissionresult?id=2270)
 * 800 random features, L2 and intercept: [...]()
 
 Easy baseline: 0.77576
