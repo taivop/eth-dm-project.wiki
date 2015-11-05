@@ -9,7 +9,7 @@ Submission server (Infinite batch size):
 * 250 random features: [0.78752](http://project.las.ethz.ch/submissionresult?id=2076), C=0.1, dual=False, penalty='l1'
 
 Submission server (new)
-* 800 random features: [...](http://project.las.ethz.ch/svmsubmit)
+* 800 random features: [0.7601](http://project.las.ethz.ch/svmsubmit)
 
 
 Easy baseline: 0.77576
