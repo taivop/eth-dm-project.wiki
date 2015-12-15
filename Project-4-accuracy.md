@@ -5,4 +5,4 @@
 
 # Hybrid
 
-* 
+* e1727787856220bc39f5d1eb2dca2a8bdc83779e => [...](http://project.las.ethz.ch/submissionresult?id=4625)
